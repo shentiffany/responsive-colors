@@ -1,0 +1,70 @@
+/* --- BASE STYLES (Mobile View) --- */
+body {
+    background-color: #dedede;
+    margin: 0;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Mobile: Divs take up full width (1 column) */
+div {
+    display: block; 
+    width: 95%;
+    margin: 10px auto;
+    padding: 2px;
+    border: 2px solid transparent; /* Keeps spacing consistent */
+}
+
+div img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* --- QUERY #1: Tablet View (772px) --- */
+@media screen and (min-width: 772px) {
+    /* Change layout to two horizontal divs (approx 2 columns) */
+    div {
+        display: inline-block;
+        width: 45%;
+        vertical-align: top; /* Keeps divs aligned at the top */
+    }
+
+    /* Images no more than 30% of viewport height */
+    div img {
+        max-height: 30vh;
+        width: auto; /* Maintains aspect ratio while limiting height */
+    }
+}
+
+/* --- QUERY #2: Large Screen View (998px) --- */
+@media screen and (min-width: 998px) {
+    /* Change layout to three horizontal divs (3 columns) */
+    div {
+        width: 30%;
+    }
+}
